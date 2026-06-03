@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowDrop Cart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-wrapper">
+            <img class="logo-img" src="images/logo.svg" alt="GlowDrop logo">
+            <h1>GlowDrop</h1>
+        </div>
+        <p>Glow up your lips with the best balms.</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="about.html" class="active">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="box cart-box">
+            <h2>Your Cart</h2>
+            <p id="cartText">Cart items: 0</p>
+            <ul id="cartList" class="cart-list"></ul>
+            <p id="cartEmpty" class="empty-cart">Your cart is empty.</p>
+            <div class="cart-summary">
+                <span id="cartCount">0 items</span>
+                <span id="cartTotal">Total: $0</span>
+            </div>
+            <div class="cart-actions">
+                <button type="button" onclick="clearCart()">Clear Cart</button>
+                <button type="button" id="checkoutButton" onclick="goToCheckout()">Proceed to Checkout</button>
+                <a class="btn" href="products.html">Back to Products</a>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 GlowDrop</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

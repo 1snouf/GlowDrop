@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GlowDrop Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-wrapper">
+            <img class="logo-img" src="images/logo.svg" alt="GlowDrop logo">
+            <h1>GlowDrop</h1>
+        </div>
+        <p>glow up your lips with our shop.</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+    <main>
+        <section class="box">
+            <h2>Contact Us</h2>
+            <p>Send us a simple message and we will reply soon. </p>
+            <form onsubmit="sendMessage(event)">
+                <label for="contactName">Name</label>
+                <input id="contactName" type="text" placeholder="Enter your name" required>
+
+                <label for="contactEmail">Email</label>
+                <input id="contactEmail" type="email" placeholder="Enter your email" required>
+
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" placeholder="Write your message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+            <p id="contactText"></p>
+        </section>
+
+        <section class="content">
+            <h2>Store Information</h2>
+            <p>Email: glowdrop@example.com</p>
+            <p>Location: Riyadh, Saudi Arabia</p>
+            <p>Opening Hours: Sunday - Thursday, 10 AM - 8 PM</p>
+            <p>Made by a student for a beginner web design project.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 GlowDrop</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

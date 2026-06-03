@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GlowDrop Checkout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo-wrapper">
+            <img class="logo-img" src="images/logo.svg" alt="GlowDrop logo">
+            <h1>GlowDrop</h1>
+        </div>
+        <p>Finish your order in a few easy steps.</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+    <main>
+        <section class="box checkout-box">
+            <h2>Checkout</h2>
+            <div class="checkout-summary">
+                <p><strong>Order items:</strong></p>
+                <ul id="checkoutItems" class="checkout-items"></ul>
+                <p id="checkoutTotal">Total: $0</p>
+            </div>
+            <form class="checkout-form" onsubmit="placeOrder(event)">
+                <label for="customerName">Name</label>
+                <input id="customerName" type="text" placeholder="Enter your name" required>
+                <label for="customerEmail">Email</label>
+                <input id="customerEmail" type="email" placeholder="Enter your email" required>
+                <label for="customerAddress">Address</label>
+                <textarea id="customerAddress" rows="3" placeholder="Enter delivery address" required></textarea>
+                <button type="submit">Place Order</button>
+            </form>
+            <p id="checkoutMessage" class="checkout-message"></p>
+            <a class="btn" href="products.html">Continue Shopping</a>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 GlowDrop</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
